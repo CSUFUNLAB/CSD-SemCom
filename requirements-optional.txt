@@ -1,0 +1,2 @@
+# CelebA only
+wilds>=2.0
